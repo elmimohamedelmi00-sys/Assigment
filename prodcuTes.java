@@ -2,7 +2,7 @@ public class prodcuTes {
     public static void main(String[] args) {
         Product p1 = new Product("P001", "Laptop", 1200.00, 10);  // 10% off
 
-        Product p2 = new Product("P002", "Headphones", 300.00, 20); // 20% off
+        Product p2 = new Product("P02", "Headphones", 300.00, 20); // 20% off
 
         printBreakdown(p1);
 
